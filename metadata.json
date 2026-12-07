@@ -1,0 +1,6 @@
+{
+  "name": "DealFlow",
+  "description": "AI financial deal marketplace with autonomous negotiation agents, escrow ledger, and E-Mpesa & Crypto wallet deposits and withdrawals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
